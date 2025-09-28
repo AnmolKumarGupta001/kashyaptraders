@@ -1,0 +1,2 @@
+# kashyaptraders
+my shop details
